@@ -66,6 +66,10 @@
 | 🧪 [java-demo](https://github.com/songqi1207/java-demo) · [java-test](https://github.com/songqi1207/java-test) · [work-project1](https://github.com/songqi1207/work-project1) · [work-project2](https://github.com/songqi1207/work-project2) | 实验 / 练习项目集 | 语法特性、框架验证 |
 | 🕸️ [jsp-project1~5](https://github.com/songqi1207?tab=repositories) | JSP / Servlet 学习项目 | Web 基础、Spring 入门 |
 
+## 📖 在线学习笔记
+
+- ☕ **[Java 八股文面试速查](https://songqi1207.github.io/java-baguwen/)** —— 集合、并发、JVM、Spring、MySQL、Redis 高频面试题，点击展开答案，[仓库地址](https://github.com/songqi1207/java-baguwen)
+
 ## 📊 GitHub 统计
 
 <div align="center">
