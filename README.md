@@ -58,83 +58,9 @@
 
 # 🗂️ 项目经历与作品
 
-这里集中展示AI应用、自动化系统、后端工程、个人产品与技术实验。涉及非公开代码的项目仅介绍功能设计和技术方案，不展示业务数据或内部源码；公开仓库均提供真实仓库入口。
+这里主要展示个人开发项目、独立产品和技术实验。优先选择有明确功能、持续迭代记录或可验证代码的仓库；公开项目提供源码入口，私有项目以项目说明为主。
 
-## 01 · 重点项目
-
-### 🤖 AutoAgent 智能体开发平台
-<sub>项目实践 · 源码未公开</sub>
-
-参与智能体创建、配置、发布和调用链路开发，围绕模型、工具和知识库构建可运行的Agent应用。
-
-- 实现工具调用链路：意图理解 → 任务规划 → 工具执行 → 结果整合。
-- 参与RAG知识库处理：文档清洗、去重、切块、结构化、Query改写和上下文拼接。
-- 参与BM25 + 向量混合召回及BGE Reranker重排优化。
-- 参与Workflow保存、运行和执行记录查看，并使用pytest、Postman进行接口联调。
-
-**技术：** Python · FastAPI · LLM API · RAG · LangChain · BM25 · BGE Reranker · Pytest
-
-### 🔄 个贷多智能体立案与RPA自动化平台
-<sub>项目实践 · 源码未公开</sub>
-
-围绕个贷案件资料处理和立案流程，串联消息任务、文档识别、RPA执行和人工确认。
-
-- 使用Kafka承接异步任务，结合OCR完成资料识别与字段提取。
-- 使用Playwright实现多账号RPA操作，处理案件页面、材料上传和任务执行。
-- 使用MongoDB记录批次、案件和执行日志，结合MinIO存储文件。
-- 通过Neo4j、OpenMetadata处理关系与元数据管理。
-- 通过案件ID + 子任务ID实现幂等，配合指数退避、错误分类、熔断、死信队列和执行监控提升任务可靠性。
-
-**技术：** Python · Kafka · Playwright · OCR · MongoDB · MinIO · Neo4j · OpenMetadata
-
-### 📄 合同智能审查系统
-<sub>个人/项目实践 · 源码未公开</sub>
-
-面向合同文档审查，结合知识库检索和多模态模型辅助识别风险，保留人工复核与修订确认流程。
-
-- 基于Dify和RAG组织合同审查流程。
-- 使用Qwen2.5-VL处理文档视觉内容。
-- 使用Celery、Redis承接异步审查任务，PostgreSQL存储业务数据。
-- 通过OnlyOffice集成文档查看与修订，审查页面采用原文定位、预期修订和人工确认的三栏布局。
-
-**技术：** Dify · RAG · Qwen2.5-VL · Celery · Redis · PostgreSQL · OnlyOffice
-
-### 🏦 银行贷款文件OCR与字段提取系统
-<sub><a href="https://github.com/songqi1207/OCR-main">OCR-main</a> · 私有仓库</sub>
-
-基于Kafka的异步文档处理服务，支持Zip批量任务、OCR识别、文档分类和指定字段提取。
-
-- 支持PDF、图片、Word等文件处理。
-- 通过Kafka生产者/消费者拆分异步处理任务。
-- 使用MongoDB管理任务和结果，MinIO存储文档。
-- 提供任务状态、结果、重试、丢弃和日志查询接口。
-- 仓库包含Docker部署、测试代码和CI/CD配置。
-
-**技术：** FastAPI · Kafka · MongoDB · MinIO · OCR · Docker · Kubernetes · Pytest
-
-### ⚖️ SupaAI 超级法助 / 法律案件工作台
-<sub><a href="https://github.com/songqi1207/legal-mvp-trae">legal-mvp-trae</a> · 私有仓库</sub>
-
-面向批量法律案件处理，覆盖项目配置、自动组卷、RPA网上立案、法院反馈跟踪和案件生命周期管理。
-
-- 通过项目、任务、案件和材料组织批量案件。
-- 支持文书变量映射、文件名标准化、材料校验和组卷输出。
-- 提供立案准备、单案/批量提交、RPA执行轨迹和失败补偿。
-- 通过案件事件、反馈和统计快照跟踪案件后续状态。
-
-### 🔎 SCI期刊官网采集与语义检索
-<sub><a href="https://github.com/songqi1207/sci">sci</a> · 私有仓库</sub>
-
-针对指定期刊最近一期目录，完成官网文章采集、字段证据校验和语义检索。
-
-- 采集题名、关键词、摘要及对应官网来源。
-- 通过完整性审计避免缺失字段或非官网数据进入检索库。
-- 采用多语言Embedding、BM25辅助召回和CrossEncoder精排。
-- 结合背景分布、分数断层和反馈校准确定检索边界。
-
-**技术：** Python · Playwright · SQLite · BM25 · Embedding · CrossEncoder
-
-## 02 · AI应用与个人产品
+## 01 · AI应用与个人产品
 
 ### 🧠 AgentForge Local
 <sub><a href="https://github.com/songqi1207/agentforge-app">agentforge-app</a> · 私有仓库</sub>
@@ -202,7 +128,7 @@ AI视频创作工作流中心，提供工作流配置、任务调度和本地剪
 
 **技术：** HTML · CSS · JavaScript · Browser Image Processing
 
-## 03 · 后端工程、测试工具与技术实验
+## 02 · 后端工程与技术实验
 
 ### 📷 <a href="https://github.com/songqi1207/sunset-album">Sunset Album · 相册管理系统</a>
 
@@ -248,7 +174,7 @@ Java抽奖系统练习项目。
 
 整理Java集合、并发、JVM、Spring、MySQL、Redis等知识点，支持在线浏览。
 
-## 04 · 其他公开作品与课程练习
+## 03 · 其他公开作品与课程练习
 
 - **<a href="https://github.com/songqi1207/jaehyun-birthday">Jaehyun Birthday</a>**：韩文生日祝福互动网页，支持响应式布局、照片展示和互动祝福。
 - **<a href="https://github.com/songqi1207/dify-docs-mintlify">Dify Docs Mintlify</a>**：基于Mintlify的Dify文档站工程实践。
