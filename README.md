@@ -1,206 +1,118 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EEA5BD,45:C7A4D8,100:8FA8D8&height=205&section=header&text=songqi1207&fontSize=58&fontColor=ffffff&animation=fadeIn&desc=AI%20Application%20%7C%20Agent%20Engineering%20%7C%20Backend%20%26%20Testing&descSize=16&descAlignY=68" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F6D5E5,50:E6D9F0,100:D4E2F5&height=220&section=header&text=songqi1207&fontSize=58&fontColor=765D78&animation=fadeIn&desc=Personal%20Projects%20%7C%20AI%20Applications%20%7C%20Engineering&descSize=16&descColor=806D84&descAlignY=68" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1200&color=CF91B1&center=true&vCenter=true&width=700&lines=Build+AI+applications+that+actually+work;Agent+%2F+RAG+%2F+Workflow+%2F+Python;From+engineering+to+testing%2C+make+systems+reliable)](https://github.com/songqi1207)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1500&color=C58DB5&center=true&vCenter=true&width=680&lines=Turning+ideas+into+working+products;AI+Applications+%C2%B7+Python+%C2%B7+Full+Stack;Learn+by+building%2C+improve+by+shipping)](https://github.com/songqi1207)
 
-<a href="https://github.com/songqi1207?tab=repositories"><img src="https://img.shields.io/badge/All%20Repositories-48-BA8DB5?style=flat-square&logo=github&logoColor=white" /></a>
-<a href="https://github.com/songqi1207?tab=stars"><img src="https://img.shields.io/badge/Interests-AI%20%26%20Engineering-9B91C8?style=flat-square" /></a>
+<p>
+  <a href="https://github.com/songqi1207?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-Selected%20Works-C58DB5?style=for-the-badge&labelColor=F8EEF5" /></a>
+  <a href="https://github.com/songqi1207"><img src="https://img.shields.io/badge/GITHUB-songqi1207-9B91C8?style=for-the-badge&labelColor=F2EFF8&logo=github&logoColor=765D78" /></a>
+</p>
 
 </div>
 
-## 👋 关于我
+## ✿ About Me
 
-我关注 **AI应用工程、Agent系统、Python后端和软件质量保障**。有AI应用开发、RAG知识库、多智能体、RPA/OCR、接口测试和自动化测试相关实践，也持续做独立产品和工程实验。
+喜欢把想法做成真正能运行的小产品。平时关注AI应用开发、Python后端、Web产品和工程实践，也会把学习过程做成可以运行、可以验证的小项目。
 
-- 🤖 **AI应用**：Agent、RAG、Tool Calling、Workflow、模型接入与效果评估
-- 🐍 **后端工程**：Python、FastAPI、Java、Spring Boot、REST API
-- 🔄 **自动化与数据处理**：Kafka、Playwright、RPA、OCR、异步任务、幂等与重试
-- 🧪 **软件测试**：接口测试、自动化测试、回归测试、AI应用效果测试、安全与性能测试
-- 🧱 **工程基础**：MySQL、PostgreSQL、MongoDB、Redis、Docker、Linux、Git
+- 🌷 **Focus**：AI应用、Agent、RAG、Python、全栈开发
+- 🧩 **Build**：从功能设计、接口开发到页面交互和部署
+- 📚 **Explore**：模型机制、检索算法、自动化与工程效率
 
-## 🧰 技术栈
+## ✧ Tech Stack
 
-**Languages & Backend**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-
-**AI & Retrieval**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-526A6E?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-9B83B8?style=flat-square)
-![Agent](https://img.shields.io/badge/Agent-C58DB5?style=flat-square)
-![BM25](https://img.shields.io/badge/BM25-8FA8D8?style=flat-square)
-
-**Data, Messaging & DevOps**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-**Testing & Quality**
-
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Python-9C9ACB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-CB9A83?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-8DBDB0?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-8EAFC8?style=flat-square&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-77717B?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-829FC5?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-7FA9C2?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-829BC2?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-8AA8C8?style=flat-square&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-8CB5D5?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-CB927F?style=flat-square&logo=git&logoColor=white" />
+</p>
 
 ---
 
-# 🗂️ 个人项目与技术作品
+## ♡ Selected Projects
 
-这里主要展示个人开发项目、独立产品和技术实验。优先选择有明确功能、持续迭代记录或可验证代码的仓库；公开项目提供源码入口，私有项目以项目说明为主。
+<p align="center">
+  <sub>6 personal projects · Click a card to explore the source code</sub>
+</p>
 
-## 01 · AI应用与个人产品
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/songqi1207/agent-platform">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=songqi1207&repo=agent-platform&theme=default&bg_color=FFF8FC&title_color=B978A8&text_color=766B78&icon_color=C58DB5&hide_border=true" width="100%" alt="Mini Agent Platform" />
+      </a>
+      <p><strong>Mini Agent Platform</strong></p>
+      <p>轻量级智能体应用平台，支持Agent创建与发布、多轮对话、Tool Calling、RAG知识库问答、运行日志和执行轨迹。</p>
+      <p><sub>FastAPI · MySQL · React · Vite · Ant Design</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/songqi1207/crystal">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=songqi1207&repo=crystal&theme=default&bg_color=FFF8FC&title_color=B978A8&text_color=766B78&icon_color=C58DB5&hide_border=true" width="100%" alt="Astraya Crystal Store" />
+      </a>
+      <p><strong>Astraya · 星脉水晶</strong></p>
+      <p>水晶电商与咨询服务产品，包含商品浏览、下单、咨询和数字证书验真流程，采用Monorepo组织应用与共享模块。</p>
+      <p><sub>Next.js · TypeScript · Prisma · SQLite · pnpm</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/songqi1207/box-wrapping">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=songqi1207&repo=box-wrapping&theme=default&bg_color=FFF8FC&title_color=B978A8&text_color=766B78&icon_color=C58DB5&hide_border=true" width="100%" alt="Box Wrapping" />
+      </a>
+      <p><strong>Box Wrapping · 照片包装纸</strong></p>
+      <p>把人物或宠物照片排版到不同主题的包装纸花纹中，支持祝福语调整和高清打印图生成，图片在浏览器本地处理。</p>
+      <p><sub>HTML · CSS · JavaScript · Image Processing</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/songqi1207/self-attention">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=songqi1207&repo=self-attention&theme=default&bg_color=FFF8FC&title_color=B978A8&text_color=766B78&icon_color=C58DB5&hide_border=true" width="100%" alt="Self Attention Lab" />
+      </a>
+      <p><strong>Self-Attention Lab</strong></p>
+      <p>从零实现单头与多头Self-Attention，配套注意力热力图、Mask对比和序列长度复杂度实验。</p>
+      <p><sub>Python · NumPy · Transformers · Visualization</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/songqi1207/goleta">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=songqi1207&repo=goleta&theme=default&bg_color=FFF8FC&title_color=B978A8&text_color=766B78&icon_color=C58DB5&hide_border=true" width="100%" alt="Logreport" />
+      </a>
+      <p><strong>Logreport · 日志分析工具</strong></p>
+      <p>基于Python标准库开发的命令行日志分析工具，支持按IP、状态码和小时聚合，并输出请求量、平均耗时与错误率。</p>
+      <p><sub>Python · argparse · unittest · CSV · JSON</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/songqi1207/jaehyun-birthday">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=songqi1207&repo=jaehyun-birthday&theme=default&bg_color=FFF8FC&title_color=B978A8&text_color=766B78&icon_color=C58DB5&hide_border=true" width="100%" alt="Jaehyun Birthday" />
+      </a>
+      <p><strong>Jaehyun Birthday · 互动生日网页</strong></p>
+      <p>韩文生日祝福互动网页，包含响应式页面、照片展示和互动祝福，可通过GitHub Pages部署，无需构建步骤。</p>
+      <p><sub>HTML · CSS · JavaScript · GitHub Pages</sub></p>
+    </td>
+  </tr>
+</table>
 
-### 🧠 AgentForge Local
-<sub><a href="https://github.com/songqi1207/agentforge-app">agentforge-app</a> · 私有仓库</sub>
-
-本地运行的Agent与LLM工程教学平台，包含Agent应用工程和MiniMind模型训练两条学习路线。
-
-- 18个Agent工程模块、170余节LLM训练课程。
-- 支持课程练习、测验、学习档案和进度管理。
-- 使用LangGraph.js作为默认图运行时，支持模型、工具、路由、审批和结构化执行轨迹。
-- 使用SQLite持久化学习数据，RAG支持FTS5 BM25及可选向量召回。
-- 使用Pyodide Web Worker运行浏览器端Python练习。
-
-**技术：** Node.js · JavaScript · LangGraph.js · SQLite · Pyodide · RAG
-
-### 🎵 AI Music Platform
-<sub><a href="https://github.com/songqi1207/music">music</a> · 私有仓库</sub>
-
-毕业设计项目：基于AI推荐的音乐平台，包含用户、艺人、歌曲、歌单、MV和推荐模块。
-
-- 前后端分离：FastAPI + React。
-- 支持用户与艺人角色、艺人申请审核、歌曲上传和媒体管理。
-- 推荐模块拆分特征处理、候选召回、重排序和用户反馈。
-- 使用Cloudflare R2管理音频资源，并通过数据库维护用户交互和内容信息。
-
-**技术：** Python · FastAPI · React · MySQL · Recommendation · Cloudflare R2
-
-### 🤖 <a href="https://github.com/songqi1207/agent-platform">Mini Agent Platform</a>
-
-轻量级Mini Dify风格智能体平台，提供Agent从配置到运行的基础闭环。
-
-- Agent创建、编辑、发布和多轮对话。
-- Tool Calling与知识库RAG问答。
-- 运行日志、执行轨迹和基础评估流程。
-- 前后端分离，包含API文档和开发说明。
-
-**技术：** FastAPI · MySQL · React · Vite · Ant Design
-
-### 🎬 <a href="https://github.com/songqi1207/douyinmain">AIVideoCreator Workflow Center</a>
-
-AI视频创作工作流中心，提供工作流配置、任务调度和本地剪映导出辅助能力。
-
-- FastAPI服务与React前端。
-- 工作流目录、任务队列、草稿Key生成和辅助文件下载。
-- 包含爬虫、桌面桥接、本地渲染Worker和Docker部署相关模块。
-
-**技术：** Python · FastAPI · React · Docker · Workflow · Playwright/自动化组件
-
-### 💎 <a href="https://github.com/songqi1207/crystal">Astraya · 星脉水晶电商</a>
-
-水晶电商与咨询服务平台，采用Monorepo组织Web应用、数据库和共享模块。
-
-- 商品浏览、下单、咨询和个人订单管理。
-- 使用NFC标识与HMAC签名生成数字证书，支持扫码验真。
-- 预留后续链上凭证扩展接口。
-
-**技术：** Next.js · TypeScript · Prisma · SQLite · pnpm · Solidity/Hardhat预留模块
-
-### 🎁 <a href="https://github.com/songqi1207/box-wrapping">Box Wrapping · 照片包装纸工具</a>
-
-把人物或宠物照片排版到主题包装纸中，生成可打印的包装图。
-
-- 支持多种包装主题、祝福语和排版页面。
-- 图片在浏览器本地处理。
-- 提供适合A4打印的高清图输出。
-
-**技术：** HTML · CSS · JavaScript · Browser Image Processing
-
-## 02 · 后端工程与技术实验
-
-### 📷 <a href="https://github.com/songqi1207/sunset-album">Sunset Album · 相册管理系统</a>
-
-Java多模块相册项目，采用Maven聚合工程，拆分POJO、公共模块和Web模块。
-
-**技术：** Java 17 · Spring Boot 2.7 · MyBatis · MySQL · Aliyun OSS · JWT
-
-### 📊 <a href="https://github.com/songqi1207/goleta">Logreport · 访问日志分析工具</a>
-
-仅使用Python标准库实现的命令行日志分析工具。
-
-- 按客户端IP、HTTP状态码和小时维度聚合。
-- 统计请求量、平均耗时和错误率。
-- 支持table、CSV、JSON输出、时间范围过滤和异常行处理。
-- 使用unittest验证解析和统计逻辑。
-
-**技术：** Python · argparse · unittest · CSV · JSON
-
-### 🧩 <a href="https://github.com/songqi1207/self-attention">Self-Attention 实战与可视化</a>
-
-从原理到实验实现Self-Attention，包含单头、多头、Mask和复杂度分析。
-
-- 手写单头与多头Self-Attention。
-- 生成Attention热力图。
-- 对比Causal Mask和Padding Mask。
-- 通过序列长度实验观察Attention的O(n²)复杂度。
-
-**技术：** Python · NumPy · Attention · Visualization
-
-### 💬 <a href="https://github.com/songqi1207/chatbot-api">Chatbot API</a>
-
-大模型智能问答API接入与后端接口实践。
-
-### ☕ <a href="https://github.com/songqi1207/ddd-x">DDD工程脚手架</a>
-
-领域驱动设计、分层结构与后端工程组织实践。
-
-### 🎰 <a href="https://github.com/songqi1207/Lottery-sq">Lottery-sq</a>
-
-Java抽奖系统练习项目。
-
-### 📚 <a href="https://songqi1207.github.io/java-baguwen/">Java八股文面试速查</a>
-
-整理Java集合、并发、JVM、Spring、MySQL、Redis等知识点，支持在线浏览。
-
-## 03 · 其他公开作品与课程练习
-
-- **<a href="https://github.com/songqi1207/jaehyun-birthday">Jaehyun Birthday</a>**：韩文生日祝福互动网页，支持响应式布局、照片展示和互动祝福。
-- **<a href="https://github.com/songqi1207/dify-docs-mintlify">Dify Docs Mintlify</a>**：基于Mintlify的Dify文档站工程实践。
-- **Java / Web练习仓库**：<a href="https://github.com/songqi1207/infect">infect</a> · <a href="https://github.com/songqi1207/system-java">system-java</a> · <a href="https://github.com/songqi1207/teacher-java">teacher-java</a> · <a href="https://github.com/songqi1207/java-demo">java-demo</a> · <a href="https://github.com/songqi1207/java-test">java-test</a>
-- **JSP课程练习**：<a href="https://github.com/songqi1207/jsp-project1">jsp-project1</a> · <a href="https://github.com/songqi1207/jsp-project2">jsp-project2</a> · <a href="https://github.com/songqi1207/jsp-project3">jsp-project3</a> · <a href="https://github.com/songqi1207/jsp-project4">jsp-project4</a> · <a href="https://github.com/songqi1207/jsp-project5">jsp-project5</a>
-- **其他工作流与部署实验**：<a href="https://github.com/songqi1207/dy-tt">dy-tt</a>（私有仓库）。
-
-> 说明：公开仓库可直接查看源码；私有仓库仅展示项目方向与技术实践，不代表招聘方可以访问源码。空仓库、临时测试仓库和重复实验仓库不作为独立作品展示。完整仓库列表见 <a href="https://github.com/songqi1207?tab=repositories">Repositories</a>。
-
----
-
-## 📊 GitHub Statistics
+## ✿ GitHub Overview
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=songqi1207&show_icons=true&hide_border=true&theme=default&title_color=C58DB5&icon_color=9B91C8&text_color=596273" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=songqi1207&layout=compact&hide_border=true&theme=default&title_color=C58DB5&text_color=596273" />
-
-<img height="165" src="https://streak-stats.demolab.com?user=songqi1207&hide_border=true&background=FFFFFF&ring=C58DB5&fire=E9A5BD&currStreakLabel=9B91C8" />
-
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=songqi1207&show_icons=true&hide_border=true&bg_color=FFF8FC&title_color=B978A8&text_color=766B78&icon_color=C58DB5" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=songqi1207&layout=compact&hide_border=true&bg_color=FFF8FC&title_color=B978A8&text_color=766B78" />
+  <br/>
+  <img height="160" src="https://streak-stats.demolab.com?user=songqi1207&hide_border=true&background=FFF8FC&ring=C58DB5&fire=E9A5BD&currStreakLabel=B978A8&sideLabels=766B78&dates=9A8C9B" />
 </div>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EEA5BD,45:C7A4D8,100:8FA8D8&height=110&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F6D5E5,50:E6D9F0,100:D4E2F5&height=110&section=footer" width="100%" />
 
-**Thanks for visiting!** ✨
+<sub>Thanks for stopping by ♡ Keep building, keep exploring.</sub>
 
 </div>
